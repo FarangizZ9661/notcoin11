@@ -1,0 +1,66 @@
+body {
+  font-family: "Poppins", sans-serif;
+  background: radial-gradient(circle at top, #3737b3, #7f2986);
+  color: white;
+  text-align: center;
+  margin: 0;
+  padding: 0;
+  height: 100vh;
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+}
+
+.header h2 {
+  margin: 0;
+  color: #49ee17;
+}
+
+.rank {
+  font-size: 1.1em;
+  color: rgb(248, 236, 236);
+}
+
+.coins h1 {
+  font-size: 3em;
+  margin: 0.2em 0;
+}
+
+.coin {
+  width: 150px;
+  height: 150px;
+  background: radial-gradient(circle at 30% 30%, #ffa600, #b8860b);
+  border-radius: 50%;
+  margin-top: 20px;
+  cursor: pointer;
+  transition: transform 0.1s;
+  box-shadow: 0 0 30px rgba(255, 0, 0, 0.959);
+}
+
+.coin:active {
+  transform: scale(0.9);
+}
+
+.footer {
+  margin-top: 30px;
+}
+
+button {
+  background-color: #32d800;
+  border: none;
+  color: white;
+  padding: 10px 25px;
+  border-radius: 8px;
+  font-size: 1em;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background-color: #b67600;
+}
